@@ -1,0 +1,175 @@
+softschema:
+  contract: packing.squares:Witness/v2
+  envelope: witness
+  schema: witness.schema.yaml
+  status: enforced
+witness:
+  id: W-n050-exact-rational
+  n: 50
+  side: '53/7'
+  coordinates:
+    origin: lower-left
+    axes: x-right-y-up
+    angle_unit: not-applicable
+  representation: center-basis
+  square_size: 1
+  scalar:
+    kind: rational
+  source:
+    path: packing/witnesses/known-best/n-050.yaml
+    url: https://kingbird.myphotos.cc/packing/square-50.svg
+  claim:
+    coordinate_provenance: derived-exact
+    method: exact-rational
+    credit: "found by Thomas Schadt; source [Kingbird]; https://kingbird.myphotos.cc/packing/square-50.svg"
+  squares:
+    - id: '1'
+      center: ['1/2', '99/14']
+      basis: ['1', '0']
+    - id: '2'
+      center: ['3/2', '99/14']
+      basis: ['1', '0']
+    - id: '3'
+      center: ['5/2', '99/14']
+      basis: ['1', '0']
+    - id: '4'
+      center: ['1/2', '85/14']
+      basis: ['1', '0']
+    - id: '5'
+      center: ['3/2', '85/14']
+      basis: ['1', '0']
+    - id: '6'
+      center: ['1/2', '71/14']
+      basis: ['1', '0']
+    - id: '7'
+      center: ['1/2', '1/2']
+      basis: ['1', '0']
+    - id: '8'
+      center: ['3/2', '1/2']
+      basis: ['1', '0']
+    - id: '9'
+      center: ['5/2', '1/2']
+      basis: ['1', '0']
+    - id: '10'
+      center: ['7/2', '1/2']
+      basis: ['1', '0']
+    - id: '11'
+      center: ['1/2', '3/2']
+      basis: ['1', '0']
+    - id: '12'
+      center: ['3/2', '3/2']
+      basis: ['1', '0']
+    - id: '13'
+      center: ['5/2', '3/2']
+      basis: ['1', '0']
+    - id: '14'
+      center: ['1/2', '5/2']
+      basis: ['1', '0']
+    - id: '15'
+      center: ['3/2', '5/2']
+      basis: ['1', '0']
+    - id: '16'
+      center: ['1/2', '7/2']
+      basis: ['1', '0']
+    - id: '17'
+      center: ['3/2', '7/2']
+      basis: ['1', '0']
+    - id: '18'
+      center: ['1143/350', '2151/350']
+      basis: ['4/5', '3/5']
+    - id: '19'
+      center: ['181/70', '377/70']
+      basis: ['4/5', '3/5']
+    - id: '20'
+      center: ['25/14', '67/14']
+      basis: ['4/5', '3/5']
+    - id: '21'
+      center: ['1409/350', '1913/350']
+      basis: ['4/5', '3/5']
+    - id: '22'
+      center: ['1171/350', '1647/350']
+      basis: ['4/5', '3/5']
+    - id: '23'
+      center: ['891/350', '1437/350']
+      basis: ['4/5', '3/5']
+    - id: '24'
+      center: ['1703/350', '848/175']
+      basis: ['4/5', '3/5']
+    - id: '25'
+      center: ['293/70', '143/35']
+      basis: ['4/5', '3/5']
+    - id: '26'
+      center: ['237/70', '122/35']
+      basis: ['4/5', '3/5']
+    - id: '27'
+      center: ['947/350', '477/175']
+      basis: ['4/5', '3/5']
+    - id: '28'
+      center: ['99/14', '1/2']
+      basis: ['1', '0']
+    - id: '29'
+      center: ['85/14', '1/2']
+      basis: ['1', '0']
+    - id: '30'
+      center: ['71/14', '1/2']
+      basis: ['1', '0']
+    - id: '31'
+      center: ['99/14', '3/2']
+      basis: ['1', '0']
+    - id: '32'
+      center: ['85/14', '3/2']
+      basis: ['1', '0']
+    - id: '33'
+      center: ['99/14', '5/2']
+      basis: ['1', '0']
+    - id: '34'
+      center: ['99/14', '99/14']
+      basis: ['1', '0']
+    - id: '35'
+      center: ['85/14', '99/14']
+      basis: ['1', '0']
+    - id: '36'
+      center: ['71/14', '99/14']
+      basis: ['1', '0']
+    - id: '37'
+      center: ['57/14', '99/14']
+      basis: ['1', '0']
+    - id: '38'
+      center: ['99/14', '85/14']
+      basis: ['1', '0']
+    - id: '39'
+      center: ['85/14', '85/14']
+      basis: ['1', '0']
+    - id: '40'
+      center: ['71/14', '85/14']
+      basis: ['1', '0']
+    - id: '41'
+      center: ['99/14', '71/14']
+      basis: ['1', '0']
+    - id: '42'
+      center: ['85/14', '71/14']
+      basis: ['1', '0']
+    - id: '43'
+      center: ['99/14', '57/14']
+      basis: ['1', '0']
+    - id: '44'
+      center: ['85/14', '57/14']
+      basis: ['1', '0']
+    - id: '45'
+      center: ['1507/350', '499/350']
+      basis: ['4/5', '3/5']
+    - id: '46'
+      center: ['349/70', '153/70']
+      basis: ['4/5', '3/5']
+    - id: '47'
+      center: ['81/14', '39/14']
+      basis: ['4/5', '3/5']
+    - id: '48'
+      center: ['1241/350', '737/350']
+      basis: ['4/5', '3/5']
+    - id: '49'
+      center: ['1479/350', '1003/350']
+      basis: ['4/5', '3/5']
+    - id: '50'
+      center: ['1759/350', '1213/350']
+      basis: ['4/5', '3/5']
